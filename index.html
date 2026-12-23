@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="ru" class="scroll-smooth">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ECLIPSE — закрытый шоу-бар в центре Москвы | 18+</title>
+<meta name="description" content="Мужской клуб и шоу-бар на Новом Арбате. Шоу-балет, VIP-ложи, авторский бар. Ежедневно 21:00–06:00. 18+">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Manrope:wght@400;600&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com/3.4.17"></script>
+<script>
+tailwind.config={theme:{extend:{colors:{night:'#0A0A0A',gold:'#B8955A',wine:'#5E1426',smoke:'#A8A09A'},fontFamily:{display:['"Cormorant Garamond"','serif'],sans:['Manrope','sans-serif']}}}};
+try{if(localStorage.getItem('eclipse_adult')==='1')document.documentElement.classList.add('adult')}catch(e){}
+</script>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body class="bg-night text-stone-200 font-sans">
+
+<div id="gate" role="dialog" aria-modal="true" aria-labelledby="gate-title" class="fixed inset-0 z-50 grid place-items-center bg-black/95 backdrop-blur p-6">
+  <div class="max-w-sm w-full border border-gold/40 p-8 text-center">
+    <h2 id="gate-title" class="font-display text-4xl">Вам есть 18 лет?</h2>
+    <p class="mt-3 text-smoke">Сайт предназначен только для совершеннолетних.</p>
+    <button id="yes" class="btn w-full mt-6">Мне есть 18</button>
+    <button id="no" class="mt-4 text-smoke underline">Мне нет 18</button>
+  </div>
+</div>
+
+<div id="site">
+<header class="fixed top-0 inset-x-0 z-40 bg-night/90 backdrop-blur border-b border-white/10">
+  <div class="wrap flex items-center justify-between h-16 gap-3">
+    <a href="#top" class="font-display text-2xl tracking-[.3em] text-gold">ECLIPSE</a>
+    <nav id="nav" class="hidden lg:flex absolute lg:static top-16 inset-x-0 flex-col lg:flex-row gap-5 p-5 lg:p-0 bg-night lg:bg-transparent text-sm">
+      <a href="#about">О клубе</a><a href="#events">Афиша</a><a href="#halls">Залы</a><a href="#faq">Правила</a><a href="#booking">Контакты</a>
+    </nav>
+    <div class="flex items-center gap-3">
+      <a href="#booking" class="btn hidden sm:inline-block !py-2">Забронировать стол</a>
+      <a href="https://t.me/your_club" target="_blank" rel="noopener" aria-label="Telegram" class="text-gold p-2"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M22 3 2 11l6 2 2 7 3-4 5 4 4-17ZM9 13l9-6-7 8-.5 3L9 13Z"/></svg></a>
+      <button id="burger" class="lg:hidden text-sm" aria-expanded="false" aria-controls="nav">Меню</button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+<!-- Фон: замените на <video autoplay muted loop playsinline> или картинку -->
+<section class="hero relative min-h-screen flex items-end overflow-hidden">
+  <div class="eclipse" aria-hidden="true"></div>
+  <div class="wrap relative pb-16 pt-28">
+    <h1 class="font-display text-5xl sm:text-7xl lg:text-8xl leading-[.95] max-w-4xl">Эстетика ночи в центре Москвы</h1>
+    <p class="mt-6 max-w-md text-smoke text-lg">Закрытый шоу-бар на Новом Арбате. Приватная атмосфера, шоу-балет и авторский бар каждую ночь с 21:00 до 06:00.</p>
+    <div class="mt-8 flex flex-col sm:flex-row gap-3">
+      <a href="#booking" class="btn">Забронировать стол</a><a href="#events" class="btn-line">Смотреть афишу</a>
+    </div>
+    <p class="mt-6 text-sm text-smoke">Будни: вход без депозита. Выходные: от 3 000 ₽. 18+</p>
+  </div>
+</section>
+
+<section id="about" class="wrap sec reveal">
+  <h2 class="title">Клуб, где вечер остаётся вашим</h2>
+  <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-px bg-gold/25">
+    <article class="cell"><h3>Приватность</h3><p>Отдельные ложи, деликатный персонал и никаких списков гостей на публике.</p></article>
+    <article class="cell"><h3>Авторский бар</h3><p>Сезонная карта и коллекция крепких напитков. Коктейли от 1 200 ₽.</p></article>
+    <article class="cell"><h3>Ночное шоу</h3><p>Шоу-балет, живой вокал и диджей-сеты с 23:00 до рассвета.</p></article>
+    <article class="cell"><h3>Безопасность</h3><p>Строгий FC/DC, охрана на входе. Фото и видео внутри запрещены.</p></article>
+  </div>
+</section>
+
+<section id="events" class="wrap sec reveal">
+  <h2 class="title">Афиша недели</h2>
+  <article class="event"><p class="date">Четверг, 24 декабря</p><div><h3>Спецгость: голос полуночи</h3><p>Приглашённая джазовая вокалистка, свечи и рождественская коктейльная карта.</p></div><a href="#booking" class="btn-line" data-date="2026-12-24">Забронировать</a></article>
+  <article class="event"><p class="date">Пятница, 25 декабря</p><div><h3>Golden Eclipse</h3><p>Премьера программы шоу-балета в золоте и чёрном бархате.</p></div><a href="#booking" class="btn-line" data-date="2026-12-25">Забронировать</a></article>
+  <article class="event"><p class="date">Суббота, 26 декабря</p><div><h3>Бордовая ночь</h3><p>Большое ночное шоу, диджей-сет до 06:00 и комплимент от бара ложам.</p></div><a href="#booking" class="btn-line" data-date="2026-12-26">Забронировать</a></article>
+</section>
+
+<section id="halls" class="wrap sec reveal">
+  <h2 class="title">Залы и VIP-зоны</h2>
+  <div class="grid md:grid-cols-3 gap-5">
+    <article class="hall"><div class="ph from-wine"></div><h3>Основной зал у сцены</h3><p>Столы на 2–6 гостей. Лучший обзор шоу.</p><b>Депозит от 15 000 ₽</b></article>
+    <article class="hall"><div class="ph from-[#4a3a1c]"></div><h3>VIP-ложи</h3><p>До 8 гостей. Мягкие диваны, личный официант.</p><b>Депозит от 40 000 ₽</b></article>
+    <article class="hall"><div class="ph from-[#321447]"></div><h3>Приватные караоке-комнаты</h3><p>До 12 гостей. Звукоизоляция, свой звук и бар-сервис.</p><b>Депозит от 70 000 ₽</b></article>
+  </div>
+</section>
+
+<section id="faq" class="wrap sec reveal !max-w-3xl">
+  <h2 class="title">Правила посещения и вопросы</h2>
+  <details name="faq"><summary>Какой дресс-код?</summary><p>Smart casual и выше. Спортивная одежда, шорты и пляжная обувь не допускаются. Администратор вправе отказать во входе (FC/DC).</p></details>
+  <details name="faq"><summary>Нужен ли документ?</summary><p>Да, возьмите паспорт или водительское удостоверение. Вход строго 18+.</p></details>
+  <details name="faq"><summary>Как можно оплатить?</summary><p>Картами «Мир», по СБП и наличными. Депозит расходуется на меню и бар.</p></details>
+  <details name="faq"><summary>Есть ли парковка?</summary><p>Охраняемая парковка рядом с клубом. Место лучше указать при бронировании.</p></details>
+  <details name="faq"><summary>Как вы защищаете конфиденциальность?</summary><p>Съёмка внутри запрещена, камеры гостей заклеиваются на входе. Контакты используются только для брони.</p></details>
+</section>
+
+<section id="booking" class="wrap sec reveal grid lg:grid-cols-2 gap-10">
+  <form id="form" class="space-y-4">
+    <h2 class="title !mb-4">Забронировать стол</h2>
+    <label>Имя<input name="name" required maxlength="60" autocomplete="name"></label>
+    <label>Телефон или ник в Telegram<input name="contact" required minlength="5" maxlength="60"></label>
+    <div class="grid grid-cols-2 gap-3">
+      <label>Дата<input type="date" name="date" required></label>
+      <label>Гостей<input type="number" name="guests" min="1" max="30" value="2" required></label>
+    </div>
+    <input name="website" tabindex="-1" autocomplete="off" class="hidden" aria-hidden="true">
+    <label class="!flex gap-3 text-sm"><input type="checkbox" name="consent" required class="!w-4 !mt-1 shrink-0"><span>Согласен на обработку персональных данных по <a href="privacy.html" class="underline">политике</a></span></label>
+    <button class="btn w-full">Отправить заявку</button>
+    <p id="status" role="status" class="text-center"></p>
+  </form>
+  <div class="space-y-4">
+    <h2 class="title !mb-4">Контакты</h2>
+    <p>Москва, ЦАО, ул. Новый Арбат, 15<br>м. «Арбатская», 6 минут пешком<br>Ежедневно 21:00–06:00</p>
+    <p class="flex flex-wrap gap-4 text-gold"><a href="tel:+74950000000">+7 (495) 000-00-00</a><a href="https://t.me/your_club">Telegram</a><a href="https://wa.me/74950000000">WhatsApp</a></p>
+    <!-- Замените блок на iframe из Конструктора Яндекс Карт -->
+    <div class="map h-72 grid place-items-center border border-white/10"><a class="btn-line bg-night" target="_blank" rel="noopener" href="https://yandex.ru/maps/?text=Москва%2C%20Новый%20Арбат%2C%2015">Открыть в Яндекс Картах</a></div>
+  </div>
+</section>
+</main>
+<footer class="wrap py-8 text-sm text-smoke border-t border-white/10">© ECLIPSE. 18+. Информация на сайте не является публичной офертой.</footer>
+</div>
+<script src="js/main.js"></script>
+</body>
+</html>
